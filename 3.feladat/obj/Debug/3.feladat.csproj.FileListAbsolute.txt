@@ -1,0 +1,6 @@
+C:\Users\tanulo\source\repos\Doga_TothLaszlo\3.feladat\bin\Debug\3.feladat.exe.config
+C:\Users\tanulo\source\repos\Doga_TothLaszlo\3.feladat\bin\Debug\3.feladat.exe
+C:\Users\tanulo\source\repos\Doga_TothLaszlo\3.feladat\bin\Debug\3.feladat.pdb
+C:\Users\tanulo\source\repos\Doga_TothLaszlo\3.feladat\obj\Debug\3.feladat.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\Doga_TothLaszlo\3.feladat\obj\Debug\3.feladat.exe
+C:\Users\tanulo\source\repos\Doga_TothLaszlo\3.feladat\obj\Debug\3.feladat.pdb

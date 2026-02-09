@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29102.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "1.feladat", "1.feladat\1.feladat.csproj", "{97FC95DA-806F-459F-92B4-73F112A339C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "2.feladat", "2.feladat\2.feladat.csproj", "{08F1862F-18DC-4587-9E56-45CC2AE28356}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "3.feladat", "3.feladat\3.feladat.csproj", "{5AA5F7B6-8CBA-4CCA-92D6-D0D4F30630EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{97FC95DA-806F-459F-92B4-73F112A339C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97FC95DA-806F-459F-92B4-73F112A339C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97FC95DA-806F-459F-92B4-73F112A339C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97FC95DA-806F-459F-92B4-73F112A339C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{08F1862F-18DC-4587-9E56-45CC2AE28356}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{08F1862F-18DC-4587-9E56-45CC2AE28356}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{08F1862F-18DC-4587-9E56-45CC2AE28356}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{08F1862F-18DC-4587-9E56-45CC2AE28356}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5AA5F7B6-8CBA-4CCA-92D6-D0D4F30630EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5AA5F7B6-8CBA-4CCA-92D6-D0D4F30630EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5AA5F7B6-8CBA-4CCA-92D6-D0D4F30630EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5AA5F7B6-8CBA-4CCA-92D6-D0D4F30630EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DD1C18AC-043C-44C4-9BD1-147E5E1C8155}
+	EndGlobalSection
+EndGlobal
